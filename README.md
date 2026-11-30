@@ -15,6 +15,9 @@ width="600">
 - Créditos finais com equipe de tradução
 - Títulos dos capítulos em imagem
 - Preservação de *rubys* originais e termos com pronúncia específica
+- Aplicação de quebra de linha automática (justify)
+- Aplicação de Itálico
+- Remoção de espaçamento nos rubys (`[texto](e x e m p l o)` → `[texto](exemplo)`)
 - Tradução de CGs
 
 <details>
