@@ -43,7 +43,7 @@ width="600">
 ## Progresso
 O jogo tem ao todo **102.153** linhas de script. 
 
-**5,14%** de trabalho feito.
+**87,1%** de trabalho feito.
 
 ---
 
