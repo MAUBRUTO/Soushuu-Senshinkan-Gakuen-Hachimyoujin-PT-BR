@@ -25,6 +25,7 @@ width="600">
 
 - Mantém **rubys originais** que integram segunda camada de contexto à obra
 - Preserva termos com ruby: `Jingi Hakkou`, `Gekihou`, `Junpou`, `Juhou`, etc.
+- Mantém termos em inglês para quando houver referências nas falas de Ayumi (Trust e Truth para ambas as Senshinkans)
 
 </details>
 
