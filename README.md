@@ -23,8 +23,8 @@ width="600">
 <details>
 <summary><strong>Ver detalhes completos</strong></summary>
 
-- Mantém **rubys originais** que explicam conceitos da obra
-- Preserva termos com ruby: `Jingi Hakko`, `Gekihou` (Alabarda), `Junpou` (Escudo), `Juhou` (Maldição), etc.
+- Mantém **rubys originais** que integram segunda camada de contexto à obra
+- Preserva termos com ruby: `Jingi Hakkou`, `Gekihou`, `Junpou`, `Juhou`, etc.
 
 </details>
 
