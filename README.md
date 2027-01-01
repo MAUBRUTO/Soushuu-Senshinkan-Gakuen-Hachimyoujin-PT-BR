@@ -13,7 +13,7 @@ width="600">
 
 - Opening (<ruby>紅蓮獄華<rt>Guren Gokuka</rt></ruby>) com legendas
 - Créditos finais com equipe de tradução
-- Títulos dos capítulos traduzidos
+- Títulos e imagens dos episódios traduzidos
 - Preservação de *rubys* originais e termos com pronúncia específica
 - Aplicação de quebra de linha automática (justify)
 - Aplicação de Itálico
