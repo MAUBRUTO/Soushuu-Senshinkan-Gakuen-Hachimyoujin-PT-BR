@@ -18,6 +18,8 @@ Diferentemente de Dies Irae que possui 5 finais fechados e Kajiri que possui 3 f
 
 - 📌 **Símbolo** `※`: Opções marcadas só aparecem após desbloquear a rota da Mizuki.
 
+- ❗ **Deixe xx comigo**: Em certo momento no Episódio 5 ocorrerá uma tela de escolhas para você provocar uma das 4 heroínas. O cenário pós essa escolha determina em qual rota você está, se tiver seguido todas as escolhas da rota de Akira, é ela quem sempre aparecerá não importa qual outra escolha você tome. Se suas escolhas foram todas no aleatório até esse momento, a respectiva heróina que aparecer definirá em qual rota você está. Obviamente, Sera não aparecerá se for sua primeira run.
+
 Dado todos esses avisos, vamos pro guia.
 
 
